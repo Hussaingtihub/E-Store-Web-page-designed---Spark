@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Sign up/Spark</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="newcss.css">
+        <link rel="icon" href="final.png" type="image/logo.png">
+       
+        
+    </head>
+    <body>
+     
+        <!-- Login form -->
+
+       <form name="myForm" class="form" onsubmit="return validateForm()">
+           <!-- Logo -->
+            <img src="final.png" width="85" height="85" alt="imagelogo" style="display: block; margin: 0 auto;"/>
+
+    <p class="title">Register </p>
+    <p  class="message">Signup now and get full access to our site. </p>
+        <div class="flex">
+        <label>
+            <input name="Fname" required="" placeholder="" type="text" class="input">
+            <span>Firstname</span>
+        </label>
+
+        <label>
+            <input  name="Lname" required="" placeholder="" type="text" class="input">
+            <span>Lastname</span>
+        </label>
+    </div>  
+            
+    <label>
+        <input  name="Email" required="" placeholder="" type="text" class="input">
+        <span>Email</span>
+    </label> 
+        
+    <label>
+        <input   name="password"  id="password-container" required="" placeholder="" type="password" class="input">
+        <span>Password</span>
+        
+    </label>
+    <label>
+        <input  name="confirmPassword"  id="password-container" required="" placeholder="" type="password" class="input">
+        <span>Confirm password</span>
+         
+    </label>
+    
+    <a href="index.html" class="submit" style="text-decoration:none; text-align: center;  " onclick="return validateForm()"   >Sign Up</a>
+    <p class="signin">Already have an account ? <a href="Signin.html" >Signin</a> </p>
+</form>
+
+<script>
+
+  function validateForm() {
+       
+  var Fname = document.forms["myForm"]["Fname"].value;
+  var Lname = document.forms["myForm"]["Lname"].value;
+  var password = document.forms["myForm"]["password"].value;
+  var confirmPassword = document.forms["myForm"]["confirmPassword"].value;
+  var email = document.forms["myForm"]["Email"].value;
+  var lettersOnly = /^[a-zA-Z]+$/;
+  var emailFormat = /^[^\s\#@]+@[^\s@]{5}+\.[^\s@]{2,3}$/;
+
+  if (Fname == "" || Lname == "" || password == "" || confirmPassword == "" || email == "") {
+    alert("Please fill in all fields");
+    return false;
+  }
+
+  if (!Fname.match(lettersOnly)) {
+    alert("First name should consist only of letters");
+    return false;
+  }
+
+  if (!Lname.match(lettersOnly)) {
+    alert("Last name should consist only of letters");
+    return false;
+  }
+  if (!email.match(emailFormat)) {
+    alert("Please enter a valid email address");
+    return false;
+  }
+  if (password != confirmPassword) {
+    alert("Password and Confirm Password fields must match");
+    return false;
+  }
+
+1
+ 
+  return true;
+}
+;
+</script>
+    </body>
+</html>

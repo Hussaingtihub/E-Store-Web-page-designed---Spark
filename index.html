@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spark</title>
+    <!-- Box icons -->
+    <link rel="icon" href="final.png" type="image/logo.png">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+   
+       
+
+       
+
+
+</head>
+
+<body>
+    
+    <!-- Header -->
+
+    <header>
+        <!-- NAV -->
+        
+
+        <div style="width:100%; background-color: #ff6f00; justify-content: space-between" class="nav container">
+            
+            <!-- Logo -->
+            <a href="#">   <img src="final.PNG" style="width: 74px; height: 74px; margin-left: 30px;" width="50" height="20" alt="logo"/> </a>
+            
+            
+            <!-- Drop_Down Menu -->
+           <div style="margin-left:68px;" class="menu_bar">
+    <ul>
+        <li><a href="#"><i class='bx bx-home'></i>Home</a></li>
+        <li><a href="#"><i class='bx bx-category'></i>Categories</a>
+            <div class="sub_menu1">
+                <ul>
+                    <li><a href="#phone">Phones</a></li>
+                    <li><a href="#laptop">Laptops</a></li>
+                    <li><a href="#watch">Watches</a></li>
+                    <li><a href="#headphone">HeadPhones</a></li>
+                    
+                </ul>
+            </div>
+        </li>
+        <li><a href="#"><i class="fa fa-headset"></i>Services</a></li>
+        <li><a href="#Last"><i class='bx bxs-contact'></i>Contact Us</a></li>
+    </ul>
+</div>
+            <!-- Cart Icon -->
+            <div class="right-side" style="display: flex; justify-content: flex-end; margin-left: 100px">
+            <i  style="margin-top:14px; margin-right: 7px" class='bx bx-shopping-bag' id="cart-icon" ></i>
+           
+            <ul style="list-style: none; padding: 0; margin: 0; margin-right: 10px; margin-left: 25px; ">
+  <li style="display: inline-block; margin-left: 5px;"><img src="Signupicon.png" width="15" height="20" alt="Loginicon"/></li>
+  <li style="display: inline-block; "><a class="user" style=" margin-bottom: 12px;  text-decoration:none; display:inline-block; vertical-align:middle; font-weight: bold;" 
+                                         href="Signin.html"><span class="glyphicon glyphicon-log-in"></span> Login</a></li>
+  <br>
+   <li style="display: inline-block; margin-left:5px; "><img src="Loginicon.png" width="15" height="20" alt="Loginicon"/></li>
+   <li style="display: inline-block;"><a class="user" style="margin-bottom: 12px;  text-decoration:none; display:inline-block; vertical-align:middle; font-weight: bold;" 
+                                        href="LoginSignup.html"><span class="glyphicon glyphicon-user"></span> Sign Up</a></li>
+ 
+</ul>
+             </div>
+
+            <!-- CART -->
+            <div class="cart">
+                <h2 class="cart_title">Your Cart</h2>
+
+                <!-- CONTENT -->
+                <div class="cart_content">
+                  
+                </div>
+
+                <!-- TOTAL -->
+                <hr class="line">
+                <div class="total">
+                    <div class="total_title">Total</div>
+                    <div class="total_price">AED 0</div>
+                </div>
+                <!-- BUY BUTTON -->
+                <button class="btn_buy" type="button">Buy Now</button>
+                <!-- CART CLOSE -->
+                <i class='bx bx-x cart_close'></i>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- SHOP SECTION -->
+    <section class="shop container">
+    <h1 class="section-title">Smart Devices</h1>
+    <pre id="phone">
+        
+    </pre>
+    <!-- Mobile Phones -->
+    <h2  class="category-title" >Mobile Phones</h2>
+
+    <div class="shop-content">
+        <!-- Product1 -->
+        <div class="product-box">
+            <img src="product1.jpg" alt="" class="product_img">
+            <h2 class="product_title">IPhone 14 Pro max</h2>
+            <span class="product_price">AED 6413.90</span>
+            <div class="add-to-cart">
+                <i class='bx bx-shopping-bag'></i>
+                <span class="add-cart-text">Add to cart</span>
+            </div>
+        </div>
+        <!-- Product4 -->
+        <div class="product-box">
+            <img src="product4.jpg" alt="" class="product_img">
+            <h2 class="product_title">Samsung Galaxy S23 Ultra</h2>
+            <span class="product_price">AED 6300.10</span>
+            <div class="add-to-cart">
+                <i class='bx bx-shopping-bag'></i>
+                <span class="add-cart-text">Add to cart</span>
+            </div>
+        </div>
+        <!-- Product5 -->
+        <div class="product-box">
+            <img src="product5.jpg" alt="" class="product_img">
+            <h2 class="product_title">Samsung Galaxy Z Flip 2</h2>
+            <span class="product_price">AED 2220.50</span>
+            <div class="add-to-cart">
+                <i class='bx bx-shopping-bag'></i>
+                <span class="add-cart-text">Add to cart</span>
+            </div>
+        </div>
+        <!-- Product6 -->
+        <div class="product-box">
+            <img src="product6.jpg" alt="" class="product_img">
+            <h2 class="product_title">Samsung Galaxy Fold 2</h2>
+            <span class="product_price">AED 3999.99</span>
+            <div class="add-to-cart">
+                <i class='bx bx-shopping-bag'></i>
+                <span class="add-cart-text">Add to cart</span>
+            </div>
+        </div>
+
+    </div>
+     <pre id="laptop">
+        
+    </pre>
+            <!-- Laptops -->
+    <h2  class="category-title">Laptops</h2>
+
+    <div class="shop-content">
+            <div class="product-box">
+                <img src="product2.jpg" alt="" class="product_img">
+                <h2 class="product_title">MacBook Pro 2023</h2>
+                <span class="product_price">AED 7448.75</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+            <!-- Product9 -->
+            <div class="product-box">
+                <img src="product9.jpg" alt="" class="product_img">
+                <h2 class="product_title">Lenovo Ideapad 3 Laptop</h2>
+                <span class="product_price">AED 709.00</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+            <!-- Product10 -->
+            <div class="product-box">
+                <img src="product10.jpg" alt="" class="product_img">
+                <h2 class="product_title">Asus ROG Zephyrus Gaming Laptop </h2>
+                <span class="product_price">AED 5049.00</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+             <!-- Product10 -->
+            <div class="product-box">
+                <img src="product11.jpg" alt="" class="product_img">
+                <h2 class="product_title">Apple MacBook Air</h2>
+                <span class="product_price">AED 4185.00</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+    </div>
+     <pre id="watch">
+        
+    </pre>
+              <!-- Watches -->
+    <h2  class="category-title">Watches</h2>
+
+    <div class="shop-content">
+               <!-- Product7 -->
+            <div class="product-box">
+                <img src="product7.jpg" alt="" class="product_img">
+                <h2 class="product_title">Apple Watch Series 8</h2>
+                <span class="product_price">AED 2999.99</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+               <!-- Product7 -->
+            <div class="product-box">
+                <img src="product14.jpg" alt="" class="product_img">
+                <h2 class="product_title">Samsung Galaxy Watch 5 Pro</h2>
+                <span class="product_price">AED 1031.00</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+               <!-- Product -->
+            <div class="product-box">
+                <img src="product13.jpg" alt="" class="product_img">
+                <h2 class="product_title">Soundpeats Smartwatch SpO2 12</h2>
+                <span class="product_price">AED 139 .99</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+               <!-- Product -->
+            <div class="product-box">
+                <img src="product12.jpg" alt="" class="product_img">
+                <h2 class="product_title">Huawei Smart Band 7</h2>
+                <span class="product_price">AED 167.00</span>
+                <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+            </div>
+    </div>
+     <pre id="headphone">
+        
+    </pre>
+        <!-- Headphones -->
+    <h2  class="category-title">Headphones</h2>
+    <div class="shop-content">
+            <!-- Product3 -->
+            <div class="product-box">
+                <img src="product3.jpg" alt="" class="product_img" >
+                <h2 class="product_title">Apple AirPods Max</h2>
+                <span class="product_price">AED 2100.00</span>
+                 <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+                 
+            </div>         
+            <!-- Product3 -->
+            <div class="product-box">
+                <img src="product15.jpg" alt="" class="product_img" >
+                <h2 class="product_title">Apple Airpods Pro</h2>
+                <span class="product_price">AED 696.80</span>
+                 <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+                 
+            </div>         
+            <!-- Product3 -->
+            <div class="product-box">
+                <img src="product16.jpg" alt="" class="product_img" >
+                <h2 class="product_title">BOSE Quiet Comfort 45</h2>
+                <span class="product_price">AED 1308.00</span>
+                 <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+                 
+            </div>         
+            <!-- Product3 -->
+            <div class="product-box">
+                <img src="product17.jpg" alt="" class="product_img" >
+                <h2 class="product_title">Beats Studio 3</h2>
+                <span class="product_price">AED 849.00</span>
+                 <div class="add-to-cart">
+        <i class='bx bx-shopping-bag'></i>
+        <span class="add-cart-text">Add to cart</span>
+    </div>
+                 
+            </div>         
+          
+           
+        </div>
+    
+        <div class="black-box">
+    
+    <div id="contact-us" class="contact-info">
+      <h3>Contact Us</h3>
+      <p>Phone: (056) 456-7890</p>
+      <a href="https://shorturl.at/kpvwW">Email: hussain@gmail.com</a>
+     </div>
+  </div>
+
+        <footer>
+            <pre id="Last">
+                
+
+
+
+
+
+            </pre>
+        </footer>
+    </section>
+    <!-- Link JS -->
+    <script src="main.js"></script>
+</body>
+    
+   
+
+
+<script>
+    const blackBox = document.querySelector('.black-box');
+
+window.addEventListener('scroll', () => {
+  const scrollPosition = window.scrollY;
+  const pageHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const scrollBottom = pageHeight - scrollPosition;
+
+  if (scrollBottom < 2) {
+    blackBox.style.display = 'block';
+  } else {
+    blackBox.style.display = 'none';
+  }
+});
+
+</script>
+</html>
